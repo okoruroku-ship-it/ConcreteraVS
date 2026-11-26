@@ -1,0 +1,10 @@
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<%-- Pattern reusable para campos.
+ Ejemplo:
+ <div class="grid grid-cols-1 gap-2 text-left">
+   <label for="nombre" class="text-sm font-medium text-slate-700 dark:text-slate-200">Nombre</label>
+   <input id="nombre" name="nombre" type="text"
+          class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-sky-400 focus:ring-4 focus:ring-sky-100 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:ring-sky-900/40" />
+   <p class="hidden text-xs text-rose-600" data-error-for="nombre">Este campo es obligatorio.</p>
+ </div>
+--%>

@@ -1,0 +1,332 @@
+[
+  {
+    "role": "admin",
+    "module": "admin_dashboard",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__admin_dashboard.png"
+  },
+  {
+    "role": "admin",
+    "module": "admin_pedidos",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__admin_pedidos.png"
+  },
+  {
+    "role": "admin",
+    "module": "admin_clientes",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__admin_clientes.png"
+  },
+  {
+    "role": "admin",
+    "module": "admin_notaventa",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__admin_notaventa.png"
+  },
+  {
+    "role": "admin",
+    "module": "admin_reportes",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__admin_reportes.png"
+  },
+  {
+    "role": "admin",
+    "module": "admin_inventarios",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__admin_inventarios.png"
+  },
+  {
+    "role": "admin",
+    "module": "mod_inventario_mp",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__mod_inventario_mp.png"
+  },
+  {
+    "role": "admin",
+    "module": "admin_produccion",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__admin_produccion.png"
+  },
+  {
+    "role": "admin",
+    "module": "admin_flota",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__admin_flota.png"
+  },
+  {
+    "role": "admin",
+    "module": "admin_mantenimiento",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__admin_mantenimiento.png"
+  },
+  {
+    "role": "admin",
+    "module": "logistica_despacho",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__logistica_despacho.png"
+  },
+  {
+    "role": "admin",
+    "module": "logistica_pod",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__logistica_pod.png"
+  },
+  {
+    "role": "admin",
+    "module": "logistica_devoluciones",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__logistica_devoluciones.png"
+  },
+  {
+    "role": "admin",
+    "module": "logistica_telemetria",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__logistica_telemetria.png"
+  },
+  {
+    "role": "admin",
+    "module": "admin_usuarios",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__admin_usuarios.png"
+  },
+  {
+    "role": "admin",
+    "module": "admin_concreteras",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__admin_concreteras.png"
+  },
+  {
+    "role": "admin",
+    "module": "admin_rh",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__admin_rh.png"
+  },
+  {
+    "role": "admin",
+    "module": "admin_biia",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__admin_biia.png"
+  },
+  {
+    "role": "admin",
+    "module": "admin_rbac",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__admin_rbac.png"
+  },
+  {
+    "role": "admin",
+    "module": "mod_admin_conta",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__mod_admin_conta.png"
+  },
+  {
+    "role": "admin",
+    "module": "mod_personal",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__mod_personal.png"
+  },
+  {
+    "role": "admin",
+    "module": "mod_facturacion",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\admin__mod_facturacion.png"
+  },
+  {
+    "role": "venta",
+    "module": "venta_clientes",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\venta__venta_clientes.png"
+  },
+  {
+    "role": "venta",
+    "module": "venta_notaventa",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\venta__venta_notaventa.png"
+  },
+  {
+    "role": "venta",
+    "module": "venta_formulas_precios",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\venta__venta_formulas_precios.png"
+  },
+  {
+    "role": "venta",
+    "module": "venta_pagos",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\venta__venta_pagos.png"
+  },
+  {
+    "role": "venta",
+    "module": "venta_ventas",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\venta__venta_ventas.png"
+  },
+  {
+    "role": "venta",
+    "module": "venta_facturar",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\venta__venta_facturar.png"
+  },
+  {
+    "role": "contaduria",
+    "module": "contaduria_notaventa",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\contaduria__contaduria_notaventa.png"
+  },
+  {
+    "role": "contaduria",
+    "module": "contaduria_facturar",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\contaduria__contaduria_facturar.png"
+  },
+  {
+    "role": "contaduria",
+    "module": "contaduria_concreteras",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\contaduria__contaduria_concreteras.png"
+  },
+  {
+    "role": "contaduria",
+    "module": "contaduria_inventarios",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\contaduria__contaduria_inventarios.png"
+  },
+  {
+    "role": "contaduria",
+    "module": "contaduria_agregados",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\contaduria__contaduria_agregados.png"
+  },
+  {
+    "role": "contaduria",
+    "module": "contaduria_formulas_precios",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\contaduria__contaduria_formulas_precios.png"
+  },
+  {
+    "role": "contaduria",
+    "module": "contaduria_personal",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\contaduria__contaduria_personal.png"
+  },
+  {
+    "role": "contaduria",
+    "module": "contaduria_mantenimientos",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\contaduria__contaduria_mantenimientos.png"
+  },
+  {
+    "role": "contaduria",
+    "module": "contaduria_consumo",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\contaduria__contaduria_consumo.png"
+  },
+  {
+    "role": "contaduria",
+    "module": "contaduria_adminconta",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\contaduria__contaduria_adminconta.png"
+  },
+  {
+    "role": "contaduria",
+    "module": "contaduria_expedientes",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\contaduria__contaduria_expedientes.png"
+  },
+  {
+    "role": "comprador",
+    "module": "comprador_ordenes",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\comprador__comprador_ordenes.png"
+  },
+  {
+    "role": "comprador",
+    "module": "comprador_recepcion",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\comprador__comprador_recepcion.png"
+  },
+  {
+    "role": "comprador",
+    "module": "comprador_flujo",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\comprador__comprador_flujo.png"
+  },
+  {
+    "role": "comprador",
+    "module": "comprador_inventario",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\comprador__comprador_inventario.png"
+  },
+  {
+    "role": "comprador",
+    "module": "comprador_consumo",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\comprador__comprador_consumo.png"
+  },
+  {
+    "role": "comprador",
+    "module": "mod_inventario_mp",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\comprador__mod_inventario_mp.png"
+  },
+  {
+    "role": "comprador",
+    "module": "logistica_despacho",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\comprador__logistica_despacho.png"
+  },
+  {
+    "role": "laboratorio",
+    "module": "laboratorio_slump",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\laboratorio__laboratorio_slump.png"
+  },
+  {
+    "role": "laboratorio",
+    "module": "laboratorio_muestras",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\laboratorio__laboratorio_muestras.png"
+  },
+  {
+    "role": "laboratorio",
+    "module": "laboratorio_formulas",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\laboratorio__laboratorio_formulas.png"
+  },
+  {
+    "role": "laboratorio",
+    "module": "mod_inventario_mp",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\laboratorio__mod_inventario_mp.png"
+  },
+  {
+    "role": "gerente",
+    "module": "gerente_cronograma",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\gerente__gerente_cronograma.png"
+  },
+  {
+    "role": "gerente",
+    "module": "gerente_entradas",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\gerente__gerente_entradas.png"
+  },
+  {
+    "role": "gerente",
+    "module": "gerente_dosificacion",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\gerente__gerente_dosificacion.png"
+  },
+  {
+    "role": "gerente",
+    "module": "gerente_miconcretera",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\gerente__gerente_miconcretera.png"
+  },
+  {
+    "role": "gerente",
+    "module": "gerente_inventario",
+    "ok": true,
+    "file": "docs\\capturas_modulos\\gerente__gerente_inventario.png"
+  }
+]

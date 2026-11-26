@@ -1,0 +1,56 @@
+﻿{
+    "summary":  {
+                    "timestamp":  "2026-02-18 11:04:04",
+                    "total":  5,
+                    "pass":  3,
+                    "fail":  2
+                },
+    "tests":  [
+                  {
+                      "area":  "COMPRADOR",
+                      "test":  "ordenes create/delete",
+                      "status":  "PASS",
+                      "detail":  "create=200, delete=200, ordenId=7"
+                  },
+                  {
+                      "area":  "LABORATORIO",
+                      "test":  "formulas CRUD",
+                      "status":  "FAIL",
+                      "detail":  "No se encontro formula creada"
+                  },
+                  {
+                      "area":  "RELACION",
+                      "test":  "venta -\u003e cronograma",
+                      "status":  "PASS",
+                      "detail":  "notaId=26, agendaRows=1, visibleGerente=True"
+                  },
+                  {
+                      "area":  "RELACION",
+                      "test":  "aislamiento por planta (venta)",
+                      "status":  "PASS",
+                      "detail":  "notaPlanta2=27, visibleEnVentaP1=False"
+                  },
+                  {
+                      "area":  "RELACION",
+                      "test":  "surtido descuenta agregados",
+                      "status":  "FAIL",
+                      "detail":  "No se creo formula para surtido"
+                  }
+              ],
+    "evidence":  {
+                     "notaCronograma":  {
+                                            "agendaRows":  1,
+                                            "cronograma":  {
+                                                               "clienteNombre":  "ZZ_EDIT_20260218100145_UPD",
+                                                               "estado":  "PROGRAMADO",
+                                                               "total":  2500.00,
+                                                               "fechaRegistro":  "Feb 18, 2026, 5:04:04 AM",
+                                                               "fechaProgramada":  "Feb 18, 2026, 5:04:04 AM",
+                                                               "id":  26,
+                                                               "notaVentaId":  26,
+                                                               "plantaId":  1
+                                                           },
+                                            "notaId":  26
+                                        }
+                 }
+}

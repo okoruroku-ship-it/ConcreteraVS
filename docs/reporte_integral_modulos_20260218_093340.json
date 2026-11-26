@@ -1,0 +1,72 @@
+﻿{
+    "summary":  {
+                    "timestamp":  "2026-02-18 09:33:43",
+                    "total":  5,
+                    "pass":  4,
+                    "fail":  null
+                },
+    "tests":  [
+                  {
+                      "area":  "COMPRADOR",
+                      "test":  "ordenes create/delete",
+                      "status":  "PASS",
+                      "detail":  "create=200, delete=200, ordenId=3"
+                  },
+                  {
+                      "area":  "LABORATORIO",
+                      "test":  "formulas CRUD",
+                      "status":  "PASS",
+                      "detail":  "create=200, update=200, delete=200, formulaId=13"
+                  },
+                  {
+                      "area":  "RELACION",
+                      "test":  "venta -\u003e cronograma",
+                      "status":  "PASS",
+                      "detail":  "notaId=7, agendaRows=1, visibleGerente=True"
+                  },
+                  {
+                      "area":  "RELACION",
+                      "test":  "aislamiento por planta (venta)",
+                      "status":  "PASS",
+                      "detail":  "notaPlanta2=8, visibleEnVentaP1=False"
+                  },
+                  {
+                      "area":  "RELACION",
+                      "test":  "surtido descuenta agregados",
+                      "status":  "FAIL",
+                      "detail":  "http=400, notaId=9, formulaId=14, movs=0, arena 5000.000-\u003e5000.000, grava 5000.000-\u003e5000.000, cemento 3000.000-\u003e3000.000, apiMsg=\u003c!doctype html\u003e\u003chtml lang=\"es\"\u003e\u003chead\u003e\u003ctitle\u003eEstado HTTP 400 – Bad Request\u003c/title\u003e\u003cstyle type=\"text/css\"\u003ebody {font-family:Tahoma,Arial,sans-"
+                  }
+              ],
+    "evidence":  {
+                     "notaCronograma":  {
+                                            "agendaRows":  1,
+                                            "cronograma":  {
+                                                               "clienteNombre":  "ZZ_CJ_20260218092848",
+                                                               "estado":  "PROGRAMADO",
+                                                               "total":  2500.00,
+                                                               "fechaRegistro":  "Feb 18, 2026, 3:33:41 AM",
+                                                               "fechaProgramada":  "Feb 18, 2026, 3:33:41 AM",
+                                                               "id":  7,
+                                                               "notaVentaId":  7,
+                                                               "plantaId":  1
+                                                           },
+                                            "notaId":  7
+                                        },
+                     "surtido":  {
+                                     "movs":  0,
+                                     "formulaId":  14,
+                                     "before":  {
+                                                    "cemento":  3000.000,
+                                                    "grava":  5000.000,
+                                                    "arena":  5000.000
+                                                },
+                                     "after":  {
+                                                   "cemento":  3000.000,
+                                                   "grava":  5000.000,
+                                                   "arena":  5000.000
+                                               },
+                                     "api":  null,
+                                     "notaId":  9
+                                 }
+                 }
+}

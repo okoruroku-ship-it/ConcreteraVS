@@ -1,0 +1,43 @@
+﻿{
+    "summary":  {
+                    "timestamp":  "2026-02-19 09:01:40",
+                    "total":  5,
+                    "pass":  0,
+                    "fail":  5
+                },
+    "tests":  [
+                  {
+                      "area":  "COMPRADOR",
+                      "test":  "ordenes create/delete",
+                      "status":  "FAIL",
+                      "detail":  "HTTP 0 en listado"
+                  },
+                  {
+                      "area":  "LABORATORIO",
+                      "test":  "formulas CRUD",
+                      "status":  "FAIL",
+                      "detail":  "No se encontro formula creada"
+                  },
+                  {
+                      "area":  "RELACION",
+                      "test":  "venta -\u003e cronograma",
+                      "status":  "FAIL",
+                      "detail":  "SQL error: SELECT id FROM clientes ORDER BY id DESC LIMIT 1;"
+                  },
+                  {
+                      "area":  "RELACION",
+                      "test":  "aislamiento por planta (venta)",
+                      "status":  "FAIL",
+                      "detail":  "SQL error: SELECT id FROM clientes ORDER BY id DESC LIMIT 1;"
+                  },
+                  {
+                      "area":  "RELACION",
+                      "test":  "surtido descuenta agregados",
+                      "status":  "FAIL",
+                      "detail":  "No se creo formula para surtido"
+                  }
+              ],
+    "evidence":  {
+
+                 }
+}

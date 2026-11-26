@@ -1,0 +1,36 @@
+# Credenciales
+src/java/db.properties
+*.env
+.env
+
+# Compilados y empaquetados
+build/
+dist/
+output/
+Para servidor/
+tmp_compile/
+tmp_war_check/
+*.class
+*.war
+
+# Dependencias
+node_modules/
+LIBRERIAS/
+
+# Archivos temporales y de pruebas locales
+.tmp-*
+.tmp-*/
+docs/_ck_*.txt
+docs/_tmp_*.txt
+
+# Respaldos y volcados de BD
+*.rar
+*.zip
+/*.sql
+
+# NetBeans privado
+nbproject/private/
+
+# Vacias
+resources/
+test/

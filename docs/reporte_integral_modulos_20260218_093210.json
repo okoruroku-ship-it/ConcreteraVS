@@ -1,0 +1,58 @@
+﻿{
+    "summary":  {
+                    "timestamp":  "2026-02-18 09:32:13",
+                    "total":  5,
+                    "pass":  3,
+                    "fail":  2
+                },
+    "tests":  [
+                  {
+                      "area":  "COMPRADOR",
+                      "test":  "ordenes create/delete",
+                      "status":  "PASS",
+                      "detail":  "create=200, delete=200, ordenId=2"
+                  },
+                  {
+                      "area":  "LABORATORIO",
+                      "test":  "formulas CRUD",
+                      "status":  "PASS",
+                      "detail":  "create=200, update=200, delete=200, formulaId=11"
+                  },
+                  {
+                      "area":  "RELACION",
+                      "test":  "venta -\u003e cronograma",
+                      "status":  "FAIL",
+                      "detail":  "No se creo cliente para nota"
+                  },
+                  {
+                      "area":  "RELACION",
+                      "test":  "aislamiento por planta (venta)",
+                      "status":  "PASS",
+                      "detail":  "notaPlanta2=4, visibleEnVentaP1=False"
+                  },
+                  {
+                      "area":  "RELACION",
+                      "test":  "surtido descuenta agregados",
+                      "status":  "FAIL",
+                      "detail":  "notaId=5, formulaId=12, movs=0, arena 5000.000-\u003e5000.000, grava 5000.000-\u003e5000.000, cemento 3000.000-\u003e3000.000, apiSuccess="
+                  }
+              ],
+    "evidence":  {
+                     "surtido":  {
+                                     "movs":  0,
+                                     "formulaId":  12,
+                                     "before":  {
+                                                    "cemento":  3000.000,
+                                                    "grava":  5000.000,
+                                                    "arena":  5000.000
+                                                },
+                                     "after":  {
+                                                   "cemento":  3000.000,
+                                                   "grava":  5000.000,
+                                                   "arena":  5000.000
+                                               },
+                                     "api":  null,
+                                     "notaId":  5
+                                 }
+                 }
+}

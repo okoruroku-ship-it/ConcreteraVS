@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Explicacion de Calculos - Lista Precios Formula GASTO y VENTA</title>
+  <style>
+    :root { color-scheme: light; }
+    body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; background: #f8fafc; color: #0f172a; }
+    .page { max-width: 980px; margin: 24px auto; background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 28px 34px; box-shadow: 0 8px 22px rgba(2,6,23,.08); }
+    h1, h2, h3 { margin: 0 0 10px; }
+    h1 { font-size: 28px; }
+    h2 { font-size: 21px; margin-top: 24px; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+    h3 { font-size: 17px; margin-top: 18px; }
+    p, li { line-height: 1.45; font-size: 14px; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 6px; font-family: Consolas, monospace; font-size: 13px; }
+    .box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px; margin: 10px 0; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #f1f5f9; }
+    .muted { color: #475569; font-size: 12px; }
+    .kpi { display: inline-block; padding: 8px 10px; border-radius: 8px; border: 1px solid #cbd5e1; background: #f8fafc; margin: 4px 6px 4px 0; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>Explicacion detallada de calculos</h1>
+    <p><strong>Modulo:</strong> Venta / Contaduria</p>
+    <p><strong>Reportes:</strong> <code>LISTA PRECIOS FORMULA GASTO</code> y <code>LISTA PRECIOS FORMULA VENTA</code></p>
+    <p class="muted">Documento generado con base en la logica actual del codigo fuente (AuthController.java).</p>
+
+    <h2>1) Lista Precios Formula GASTO</h2>
+    <p>Este calculo busca obtener <strong>el costo real de materiales y produccion</strong> de una formula para un volumen (m3), sin enfoque comercial de zona.</p>
+    <div class="box">
+      <p><strong>Objetivo:</strong> saber cuanto cuesta producir el concreto (enfoque de gasto/costo).</p>
+      <p><strong>Salida principal:</strong> costo de materia prima, costo operativo, costo total por m3 y total por volumen.</p>
+    </div>
+
+    <h3>1.1 Componentes considerados</h3>
+    <ul>
+      <li>Materiales de la formula: arena, grava, cemento, agua, aditivos, diesel, D46, B19, grava 3/4, grava 3/8.</li>
+      <li>Cada material se multiplica por su cantidad de formula y por su precio unitario en inventario/agregados.</li>
+      <li>Se suma un costo de operacion por m3 (parametro configurable).</li>
+    </ul>
+
+    <h3>1.2 Formula conceptual de GASTO</h3>
+    <div class="box">
+      <p><code>costoMateriaPrima = suma(subtotal de cada componente de formula)</code></p>
+      <p><code>costoConcreto = costoMateriaPrima + costoOperacionM3</code></p>
+      <p><code>totalGasto = costoConcreto * volumenM3</code></p>
+    </div>
+
+    <h3>1.3 Para que sirve este reporte</h3>
+    <ul>
+      <li>Control de rentabilidad interna.</li>
+      <li>Detectar formulas caras por insumo.</li>
+      <li>Comparar costo real vs precio comercial.</li>
+    </ul>
+
+    <h2>2) Lista Precios Formula VENTA</h2>
+    <p>Este calculo parte del costo tecnico (como GASTO), pero agrega la parte comercial: <strong>flete por KM, utilidad, zona e IVA</strong>.</p>
+
+    <h3>2.1 Variables de entrada clave</h3>
+    <div>
+      <span class="kpi">m3 (volumen)</span>
+      <span class="kpi">distanciaKm</span>
+      <span class="kpi">zona (CENTRO / RESIDENCIAL / INDUSTRIAL / FORANEA)</span>
+      <span class="kpi">formula seleccionada</span>
+    </div>
+
+    <h3>2.2 Parametros por defecto en codigo</h3>
+    <table>
+      <thead>
+        <tr><th>Parametro</th><th>Clave</th><th>Default</th><th>Descripcion</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Costo operacion por m3</td><td><code>PRECIO_VENTA_COSTO_OPERACION_M3</code></td><td>260.53</td><td>Costo operativo unitario por m3.</td></tr>
+        <tr><td>Precio diesel</td><td><code>PRECIO_VENTA_PRECIO_DIESEL</code></td><td>27</td><td>Precio por litro para calculo de flete.</td></tr>
+        <tr><td>Capacidad camion</td><td><code>PRECIO_VENTA_CAPACIDAD_CAMION_M3</code></td><td>2</td><td>m3 transportados por camion para prorratear viaje.</td></tr>
+        <tr><td>Rendimiento</td><td><code>PRECIO_VENTA_RENDIMIENTO_KM_L</code></td><td>5</td><td>km recorridos por litro.</td></tr>
+        <tr><td>Utilidad</td><td><code>PRECIO_VENTA_UTILIDAD</code></td><td>0.20</td><td>Margen comercial minimo 20%.</td></tr>
+        <tr><td>IVA</td><td><code>PRECIO_VENTA_IVA</code></td><td>0.16</td><td>Impuesto aplicado al precio final.</td></tr>
+      </tbody>
+    </table>
+    <p class="muted">Estos parametros se pueden sobreescribir via variables de entorno o propiedades JVM con la misma clave.</p>
+
+    <h3>2.3 Calculo del flete por KM</h3>
+    <p>El sistema usa esta expresion:</p>
+    <div class="box">
+      <p><code>costoFlete = (distanciaKm / capacidadCamionM3) * precioDiesel / rendimientoKmLitro</code></p>
+    </div>
+    <p>Con defaults: <code>capacidad=2</code>, <code>diesel=27</code>, <code>rendimiento=5</code>:</p>
+    <div class="box">
+      <p><code>costoFlete = distanciaKm * 2.70</code> (antes de utilidad, zona e IVA)</p>
+    </div>
+
+    <h3>2.4 Factor por zona (cuanto suma cada zona)</h3>
+    <p>No es un monto fijo; es <strong>multiplicador porcentual</strong> del precio base.</p>
+    <table>
+      <thead>
+        <tr><th>Zona</th><th>Factor</th><th>Incremento sobre CENTRO</th><th>Motivo comercial</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>CENTRO</td><td>1.00</td><td>0%</td><td>Base de referencia.</td></tr>
+        <tr><td>RESIDENCIAL</td><td>1.03</td><td>+3%</td><td>Maniobras/tiempos de acceso.</td></tr>
+        <tr><td>INDUSTRIAL</td><td>1.05</td><td>+5%</td><td>Condiciones operativas y logistica.</td></tr>
+        <tr><td>FORANEA</td><td>1.08</td><td>+8%</td><td>Distancia/traslado y riesgo operativo.</td></tr>
+      </tbody>
+    </table>
+    <p class="muted">Si existen claves <code>PRECIO_VENTA_FACTOR_ZONA_*</code>, el sistema usa esas antes de defaults.</p>
+
+    <h3>2.5 Secuencia exacta del precio de venta</h3>
+    <div class="box">
+      <p><code>costoConcreto = costoMateriaPrima + costoOperacionM3 + costoFlete</code></p>
+      <p><code>precioBaseSinIvaM3 = costoConcreto * (1 + utilidad)</code></p>
+      <p><code>precioZonaSinIvaM3 = precioBaseSinIvaM3 * factorZona</code></p>
+      <p><code>precioConIvaM3 = precioZonaSinIvaM3 * (1 + iva)</code></p>
+      <p><code>totalVenta = precioConIvaM3 * volumenM3</code></p>
+    </div>
+
+    <h3>2.6 Impacto real de 1 km adicional (defaults)</h3>
+    <p>Base por km antes de comercial/IVA: <code>2.70</code></p>
+    <table>
+      <thead>
+        <tr><th>Zona</th><th>Formula por 1 km</th><th>Impacto aprox por m3</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>CENTRO</td><td><code>2.70 * 1.20 * 1.00 * 1.16</code></td><td>3.76</td></tr>
+        <tr><td>RESIDENCIAL</td><td><code>2.70 * 1.20 * 1.03 * 1.16</code></td><td>3.87</td></tr>
+        <tr><td>INDUSTRIAL</td><td><code>2.70 * 1.20 * 1.05 * 1.16</code></td><td>3.95</td></tr>
+        <tr><td>FORANEA</td><td><code>2.70 * 1.20 * 1.08 * 1.16</code></td><td>4.06</td></tr>
+      </tbody>
+    </table>
+
+    <h2>3) Diferencia practica entre ambos listados</h2>
+    <table>
+      <thead>
+        <tr><th>Listado</th><th>Enfoque</th><th>Incluye zona/KM</th><th>Incluye utilidad/IVA</th><th>Uso</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Formula GASTO</td><td>Costo tecnico</td><td>No comercial</td><td>No comercial</td><td>Control interno de costos</td></tr>
+        <tr><td>Formula VENTA</td><td>Precio al cliente</td><td>Si</td><td>Si</td><td>Cotizacion/venta real</td></tr>
+      </tbody>
+    </table>
+
+    <h2>4) Referencia tecnica en codigo</h2>
+    <ul>
+      <li><code>calcularPrecioFormulaVenta(...)</code>: AuthController.java (lineas ~5165+)</li>
+      <li><code>resolverFactorZona(...)</code>: AuthController.java (lineas ~5418+)</li>
+      <li><code>resolverUtilidadVenta(...)</code>: AuthController.java (lineas ~5409+)</li>
+      <li><code>leerConfigLocal(...)</code>: AuthController.java (linea ~8372)</li>
+    </ul>
+  </main>
+</body>
+</html>

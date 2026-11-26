@@ -1,0 +1,71 @@
+﻿{
+    "summary":  {
+                    "timestamp":  "2026-02-19 09:38:12",
+                    "total":  10,
+                    "pass":  10,
+                    "fail":  0
+                },
+    "steps":  [
+                  {
+                      "paso":  "Venta a cliente",
+                      "ok":  true,
+                      "detalle":  "notaId=41, clienteId=21, formulaId=37"
+                  },
+                  {
+                      "paso":  "Laboratorio aprueba slump",
+                      "ok":  true,
+                      "detalle":  "estado=APROBADO"
+                  },
+                  {
+                      "paso":  "Gerente surte y descuenta agregados",
+                      "ok":  true,
+                      "detalle":  "movs=5, arena 5017.500-\u003e5012.500, grava 4988.750-\u003e4982.500, cemento 3005.750-\u003e3004.500"
+                  },
+                  {
+                      "paso":  "Entrada de suministros",
+                      "ok":  true,
+                      "detalle":  "ids=7,8, arena 5012.500-\u003e5015.000"
+                  },
+                  {
+                      "paso":  "Laboratorio sube pruebas de consistencia",
+                      "ok":  true,
+                      "detalle":  "pruebasNota=2"
+                  },
+                  {
+                      "paso":  "Contaduria factura",
+                      "ok":  true,
+                      "detalle":  "estadoNota=Facturada, cfdi=[TIMBRADO_LOCAL\t1D2C1C50-2021-4AE4-A696-EC9543BC5F50\tTIMBRADA_LOCAL], facturacion_remision=[A-100041\t1]"
+                  },
+                  {
+                      "paso":  "Laboratorio sube 3 formulas",
+                      "ok":  true,
+                      "detalle":  "formulaIds=38,39,40"
+                  },
+                  {
+                      "paso":  "Contaduria integra inventario normal",
+                      "ok":  true,
+                      "detalle":  "producto=ProductoTrabajo_20260219_093809, inv 1-\u003e2"
+                  },
+                  {
+                      "paso":  "Gerente solicita mantenimiento",
+                      "ok":  true,
+                      "detalle":  "unidadId=7, mantId=7"
+                  },
+                  {
+                      "paso":  "Contabilidad acepta y genera ficha",
+                      "ok":  true,
+                      "detalle":  "estado=APROBADO, fichaHttp=200"
+                  }
+              ],
+    "keyIds":  {
+                   "formulasCreadas":  [
+                                           38,
+                                           39,
+                                           40
+                                       ],
+                   "clienteId":  21,
+                   "mantenimientoId":  7,
+                   "formulaBaseId":  37,
+                   "notaId":  41
+               }
+}

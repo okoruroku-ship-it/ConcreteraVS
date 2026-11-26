@@ -1,0 +1,52 @@
+﻿<!doctype html>
+<html lang='es'>
+<head>
+  <meta charset='utf-8'>
+  <title>Reporte pruebas modulos</title>
+  <style>
+    body { font-family: Segoe UI, Arial, sans-serif; background: #f5f7fb; color: #1f2937; padding: 20px; }
+    .card { background: #fff; border: 1px solid #d9e2ef; border-radius: 12px; padding: 14px 16px; margin-bottom: 16px; }
+    table { width: 100%; border-collapse: collapse; background: #fff; }
+    th, td { border: 1px solid #e5eaf3; padding: 8px 10px; text-align: left; font-size: 13px; }
+    th { background: #edf3ff; }
+    .small { color: #6b7280; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class='card'>
+    <h2>Reporte Visible de Pruebas por Modulo/Sesion</h2>
+    <div class='small'>Fecha: 2026-02-18 09:07:53 | Base URL: http://localhost:8080/ConcreteraUX</div>
+    <p><b>Navegacion de modulos:</b> 104 / 104 OK, 0 FAIL</p>
+    <p><b>Pruebas CRUD/Export:</b> 3 OK, 2 FAIL</p>
+  </div>
+  <div class='card'>
+    <h3>1) Sesiones y modulos</h3>
+    <table>
+      <thead><tr><th>Sesion</th><th>Login</th><th>Modulos</th><th>OK</th><th>FAIL</th><th>Detalle FAIL</th></tr></thead>
+      <tbody>
+<tr><td>ADMIN</td><td>OK</td><td>22</td><td style='color:#0f9d58;font-weight:700'>22</td><td style='color:#0f9d58;font-weight:700'>0</td><td></td></tr>
+<tr><td>VENTA</td><td>OK</td><td>13</td><td style='color:#0f9d58;font-weight:700'>13</td><td style='color:#0f9d58;font-weight:700'>0</td><td></td></tr>
+<tr><td>CONTADURIA</td><td>OK</td><td>13</td><td style='color:#0f9d58;font-weight:700'>13</td><td style='color:#0f9d58;font-weight:700'>0</td><td></td></tr>
+<tr><td>COMPRADOR</td><td>OK</td><td>7</td><td style='color:#0f9d58;font-weight:700'>7</td><td style='color:#0f9d58;font-weight:700'>0</td><td></td></tr>
+<tr><td>LABORATORIO</td><td>OK</td><td>6</td><td style='color:#0f9d58;font-weight:700'>6</td><td style='color:#0f9d58;font-weight:700'>0</td><td></td></tr>
+<tr><td>GERENTE_PRODUCCION</td><td>OK</td><td>15</td><td style='color:#0f9d58;font-weight:700'>15</td><td style='color:#0f9d58;font-weight:700'>0</td><td></td></tr>
+<tr><td>ADMINISTRACION</td><td>OK</td><td>13</td><td style='color:#0f9d58;font-weight:700'>13</td><td style='color:#0f9d58;font-weight:700'>0</td><td></td></tr>
+<tr><td>GERENTE</td><td>OK</td><td>15</td><td style='color:#0f9d58;font-weight:700'>15</td><td style='color:#0f9d58;font-weight:700'>0</td><td></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class='card'>
+    <h3>2) CRUD/Export (visible en BD)</h3>
+    <table>
+      <thead><tr><th>Prueba</th><th>Status</th><th>Detalle</th></tr></thead>
+      <tbody>
+<tr><td>VENTA clientes CRUD</td><td style='color:#0f9d58;font-weight:700'>OK</td><td>create/update/delete=200</td></tr>
+<tr><td>COMPRADOR ordenes create/delete</td><td style='color:#d93025;font-weight:700'>FAIL</td><td>Catalogos incompletos para comprador</td></tr>
+<tr><td>LAB formulas CRUD</td><td style='color:#d93025;font-weight:700'>FAIL</td><td>No se encontro formula creada</td></tr>
+<tr><td>ADMIN exportarPedidos</td><td style='color:#0f9d58;font-weight:700'>OK</td><td>pdf=200|application/pdf; excel=200|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet</td></tr>
+<tr><td>CONTADURIA export notas</td><td style='color:#0f9d58;font-weight:700'>OK</td><td>pdf=200|application/pdf; excel=200|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet</td></tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

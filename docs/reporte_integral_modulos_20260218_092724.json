@@ -1,0 +1,43 @@
+﻿{
+    "summary":  {
+                    "timestamp":  "2026-02-18 09:27:26",
+                    "total":  5,
+                    "pass":  2,
+                    "fail":  3
+                },
+    "tests":  [
+                  {
+                      "area":  "COMPRADOR",
+                      "test":  "ordenes create/delete",
+                      "status":  "FAIL",
+                      "detail":  "No se encontro orden creada"
+                  },
+                  {
+                      "area":  "LABORATORIO",
+                      "test":  "formulas CRUD",
+                      "status":  "PASS",
+                      "detail":  "create=200, update=200, delete=200, formulaId=7"
+                  },
+                  {
+                      "area":  "RELACION",
+                      "test":  "venta -\u003e cronograma",
+                      "status":  "FAIL",
+                      "detail":  "No se creo cliente para nota"
+                  },
+                  {
+                      "area":  "RELACION",
+                      "test":  "aislamiento por planta (venta)",
+                      "status":  "PASS",
+                      "detail":  "notaPlanta2=2, visibleEnVentaP1=False"
+                  },
+                  {
+                      "area":  "RELACION",
+                      "test":  "surtido descuenta agregados",
+                      "status":  "FAIL",
+                      "detail":  "No se creo nota para surtido"
+                  }
+              ],
+    "evidence":  {
+
+                 }
+}

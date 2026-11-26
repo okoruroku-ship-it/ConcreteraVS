@@ -1,0 +1,108 @@
+﻿{
+    "summary":  {
+                    "timestamp":  "2026-02-19 09:07:20",
+                    "baseUrl":  "http://localhost:8080/ConcreteraUX",
+                    "totalModules":  8,
+                    "modulesPass":  0,
+                    "modulesFail":  8,
+                    "totalOps":  6,
+                    "opsPass":  0,
+                    "opsFail":  6
+                },
+    "moduleChecks":  [
+                         {
+                             "role":  "ADMIN",
+                             "module":  "(login/app)",
+                             "status":  "FAIL",
+                             "http":  0,
+                             "detail":  "No carga /app"
+                         },
+                         {
+                             "role":  "VENTA",
+                             "module":  "(login/app)",
+                             "status":  "FAIL",
+                             "http":  0,
+                             "detail":  "No carga /app"
+                         },
+                         {
+                             "role":  "CONTADURIA",
+                             "module":  "(login/app)",
+                             "status":  "FAIL",
+                             "http":  0,
+                             "detail":  "No carga /app"
+                         },
+                         {
+                             "role":  "COMPRADOR",
+                             "module":  "(login/app)",
+                             "status":  "FAIL",
+                             "http":  0,
+                             "detail":  "No carga /app"
+                         },
+                         {
+                             "role":  "LABORATORIO",
+                             "module":  "(login/app)",
+                             "status":  "FAIL",
+                             "http":  0,
+                             "detail":  "No carga /app"
+                         },
+                         {
+                             "role":  "GERENTE_PRODUCCION",
+                             "module":  "(login/app)",
+                             "status":  "FAIL",
+                             "http":  0,
+                             "detail":  "No carga /app"
+                         },
+                         {
+                             "role":  "ADMINISTRACION",
+                             "module":  "(login/app)",
+                             "status":  "FAIL",
+                             "http":  0,
+                             "detail":  "No carga /app"
+                         },
+                         {
+                             "role":  "GERENTE",
+                             "module":  "(login/app)",
+                             "status":  "FAIL",
+                             "http":  0,
+                             "detail":  "No carga /app"
+                         }
+                     ],
+    "operationChecks":  [
+                            {
+                                "area":  "VENTA",
+                                "test":  "Clientes CRUD",
+                                "status":  "FAIL",
+                                "detail":  "No se encontro cliente creado en la lista"
+                            },
+                            {
+                                "area":  "LABORATORIO",
+                                "test":  "Formulas CRUD",
+                                "status":  "FAIL",
+                                "detail":  "No se encontro formula creada en la lista"
+                            },
+                            {
+                                "area":  "GERENTE",
+                                "test":  "Personal CRUD",
+                                "status":  "FAIL",
+                                "detail":  "No se encontro personal creado en la lista"
+                            },
+                            {
+                                "area":  "COMPRADOR",
+                                "test":  "Ordenes create/delete",
+                                "status":  "FAIL",
+                                "detail":  "Catalogos incompletos (proveedores/materiales vacios)"
+                            },
+                            {
+                                "area":  "ADMIN",
+                                "test":  "Exportar pedidos (PDF/EXCEL)",
+                                "status":  "FAIL",
+                                "detail":  "pdf=0, excel=0"
+                            },
+                            {
+                                "area":  "CONTADURIA",
+                                "test":  "Exportar notas (PDF/EXCEL)",
+                                "status":  "FAIL",
+                                "detail":  "pdf=0, excel=0"
+                            }
+                        ]
+}

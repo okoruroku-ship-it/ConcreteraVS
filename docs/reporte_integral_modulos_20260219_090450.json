@@ -1,0 +1,77 @@
+﻿{
+    "summary":  {
+                    "timestamp":  "2026-02-19 09:04:53",
+                    "total":  5,
+                    "pass":  5,
+                    "fail":  0
+                },
+    "tests":  [
+                  {
+                      "area":  "COMPRADOR",
+                      "test":  "ordenes create/delete",
+                      "status":  "PASS",
+                      "detail":  "create=200, delete=200, ordenId=10"
+                  },
+                  {
+                      "area":  "LABORATORIO",
+                      "test":  "formulas CRUD",
+                      "status":  "PASS",
+                      "detail":  "create=200, update=200, delete=200, formulaId=28"
+                  },
+                  {
+                      "area":  "RELACION",
+                      "test":  "venta -\u003e cronograma",
+                      "status":  "PASS",
+                      "detail":  "notaId=34, agendaRows=1, visibleGerente=True"
+                  },
+                  {
+                      "area":  "RELACION",
+                      "test":  "aislamiento por planta (venta)",
+                      "status":  "PASS",
+                      "detail":  "notaPlanta2=35, visibleEnVentaP1=False"
+                  },
+                  {
+                      "area":  "RELACION",
+                      "test":  "surtido descuenta agregados",
+                      "status":  "PASS",
+                      "detail":  "http=200, notaId=36, formulaId=30, movs=5, arena 5019.000-\u003e5017.000, grava 4994.000-\u003e4992.000, cemento 3008.000-\u003e3007.000, apiMsg=Pedido surtido correctamente"
+                  }
+              ],
+    "evidence":  {
+                     "notaCronograma":  {
+                                            "agendaRows":  1,
+                                            "cronograma":  {
+                                                               "clienteNombre":  "ZZ_QA_CLI_20260219090452",
+                                                               "estado":  "PROGRAMADO",
+                                                               "total":  2500.00,
+                                                               "fechaRegistro":  "Feb 19, 2026, 3:04:52 AM",
+                                                               "fechaProgramada":  "Feb 19, 2026, 3:04:52 AM",
+                                                               "id":  34,
+                                                               "notaVentaId":  34,
+                                                               "plantaId":  1
+                                                           },
+                                            "notaId":  34
+                                        },
+                     "surtido":  {
+                                     "movs":  5,
+                                     "formulaId":  30,
+                                     "before":  {
+                                                    "cemento":  3008.000,
+                                                    "grava":  4994.000,
+                                                    "arena":  5019.000
+                                                },
+                                     "after":  {
+                                                   "cemento":  3007.000,
+                                                   "grava":  4992.000,
+                                                   "arena":  5017.000
+                                               },
+                                     "api":  {
+                                                 "remisionId":  5,
+                                                 "success":  true,
+                                                 "folioRemision":  "REM-ATN-36-1771513493752",
+                                                 "message":  "Pedido surtido correctamente"
+                                             },
+                                     "notaId":  36
+                                 }
+                 }
+}

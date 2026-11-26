@@ -1,0 +1,38 @@
+[
+  {
+    "role": "admin",
+    "module": "LOGIN",
+    "ok": false,
+    "error": "Error: Login no redirigio a /app. URL actual: https://concretera.jl.serv.net.mx/ROOT-554/autenticar"
+  },
+  {
+    "role": "venta",
+    "module": "LOGIN",
+    "ok": false,
+    "error": "Error: Login no redirigio a /app. URL actual: https://concretera.jl.serv.net.mx/ROOT-554/autenticar"
+  },
+  {
+    "role": "contaduria",
+    "module": "LOGIN",
+    "ok": false,
+    "error": "Error: Login no redirigio a /app. URL actual: https://concretera.jl.serv.net.mx/ROOT-554/autenticar"
+  },
+  {
+    "role": "comprador",
+    "module": "LOGIN",
+    "ok": false,
+    "error": "Error: Login no redirigio a /app. URL actual: https://concretera.jl.serv.net.mx/ROOT-554/autenticar"
+  },
+  {
+    "role": "laboratorio",
+    "module": "LOGIN",
+    "ok": false,
+    "error": "Error: Login no redirigio a /app. URL actual: https://concretera.jl.serv.net.mx/ROOT-554/autenticar"
+  },
+  {
+    "role": "gerente",
+    "module": "LOGIN",
+    "ok": false,
+    "error": "Error: Login no redirigio a /app. URL actual: https://concretera.jl.serv.net.mx/ROOT-554/autenticar"
+  }
+]

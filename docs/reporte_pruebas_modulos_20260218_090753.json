@@ -1,0 +1,101 @@
+﻿{
+    "module":  {
+                   "value":  [
+                                 {
+                                     "rol":  "ADMIN",
+                                     "login":  "OK",
+                                     "modules":  22,
+                                     "ok":  22,
+                                     "fail":  0,
+                                     "failed":  ""
+                                 },
+                                 {
+                                     "rol":  "VENTA",
+                                     "login":  "OK",
+                                     "modules":  13,
+                                     "ok":  13,
+                                     "fail":  0,
+                                     "failed":  ""
+                                 },
+                                 {
+                                     "rol":  "CONTADURIA",
+                                     "login":  "OK",
+                                     "modules":  13,
+                                     "ok":  13,
+                                     "fail":  0,
+                                     "failed":  ""
+                                 },
+                                 {
+                                     "rol":  "COMPRADOR",
+                                     "login":  "OK",
+                                     "modules":  7,
+                                     "ok":  7,
+                                     "fail":  0,
+                                     "failed":  ""
+                                 },
+                                 {
+                                     "rol":  "LABORATORIO",
+                                     "login":  "OK",
+                                     "modules":  6,
+                                     "ok":  6,
+                                     "fail":  0,
+                                     "failed":  ""
+                                 },
+                                 {
+                                     "rol":  "GERENTE_PRODUCCION",
+                                     "login":  "OK",
+                                     "modules":  15,
+                                     "ok":  15,
+                                     "fail":  0,
+                                     "failed":  ""
+                                 },
+                                 {
+                                     "rol":  "ADMINISTRACION",
+                                     "login":  "OK",
+                                     "modules":  13,
+                                     "ok":  13,
+                                     "fail":  0,
+                                     "failed":  ""
+                                 },
+                                 {
+                                     "rol":  "GERENTE",
+                                     "login":  "OK",
+                                     "modules":  15,
+                                     "ok":  15,
+                                     "fail":  0,
+                                     "failed":  ""
+                                 }
+                             ],
+                   "Count":  8
+               },
+    "ops":  {
+                "value":  [
+                              {
+                                  "test":  "VENTA clientes CRUD",
+                                  "status":  "OK",
+                                  "detail":  "create/update/delete=200"
+                              },
+                              {
+                                  "test":  "COMPRADOR ordenes create/delete",
+                                  "status":  "FAIL",
+                                  "detail":  "Catalogos incompletos para comprador"
+                              },
+                              {
+                                  "test":  "LAB formulas CRUD",
+                                  "status":  "FAIL",
+                                  "detail":  "No se encontro formula creada"
+                              },
+                              {
+                                  "test":  "ADMIN exportarPedidos",
+                                  "status":  "OK",
+                                  "detail":  "pdf=200|application/pdf; excel=200|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+                              },
+                              {
+                                  "test":  "CONTADURIA export notas",
+                                  "status":  "OK",
+                                  "detail":  "pdf=200|application/pdf; excel=200|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+                              }
+                          ],
+                "Count":  5
+            }
+}
